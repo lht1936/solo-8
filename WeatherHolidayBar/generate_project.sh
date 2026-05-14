@@ -1,8 +1,14 @@
 #!/bin/bash
+# WeatherHolidayBar - macOS 菜单栏天气和节假日应用
+# 项目生成脚本
+
+set -e
 
 PROJECT_NAME="WeatherHolidayBar"
 BUNDLE_ID="com.weatherholidaybar"
 MACOS_VERSION="14.0"
+
+echo "正在生成 Xcode 项目..."
 
 mkdir -p "${PROJECT_NAME}.xcodeproj"
 

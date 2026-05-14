@@ -9,6 +9,8 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     var holidayManager = HolidayManager()
     
     func applicationDidFinishLaunching(_ aNotification: Notification) {
+        NSApp.setActivationPolicy(.accessory)
+        
         setupStatusItem()
         setupPopover()
         weatherManager.fetchWeather()

@@ -61,6 +61,7 @@ cat > "${PROJECT_NAME}.xcodeproj/project.pbxproj" << 'PBXEOF'
 		08FB7793FE84155DC02AAC07 /* WeatherHolidayBar */ = {
 			isa = PBXGroup;
 			children = (
+				08FB7799FE84155DC02AAC07 /* main.swift */,
 				08FB7794FE84155DC02AAC07 /* AppDelegate.swift */,
 				08FB7795FE84155DC02AAC07 /* ContentView.swift */,
 				08FB7796FE84155DC02AAC07 /* WeatherManager.swift */,
@@ -70,6 +71,7 @@ cat > "${PROJECT_NAME}.xcodeproj/project.pbxproj" << 'PBXEOF'
 			path = WeatherHolidayBar;
 			sourceTree = "<group>";
 		};
+		08FB7799FE84155DC02AAC07 /* main.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
 		08FB7794FE84155DC02AAC07 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		08FB7795FE84155DC02AAC07 /* ContentView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		08FB7796FE84155DC02AAC07 /* WeatherManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WeatherManager.swift; sourceTree = "<group>"; };
@@ -97,6 +99,7 @@ cat > "${PROJECT_NAME}.xcodeproj/project.pbxproj" << 'PBXEOF'
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				08FB77A9FE84155DC02AAC07 /* main.swift in Sources */,
 				08FB77A4FE84155DC02AAC07 /* AppDelegate.swift in Sources */,
 				08FB77A5FE84155DC02AAC07 /* ContentView.swift in Sources */,
 				08FB77A6FE84155DC02AAC07 /* WeatherManager.swift in Sources */,
@@ -119,6 +122,7 @@ cat > "${PROJECT_NAME}.xcodeproj/project.pbxproj" << 'PBXEOF'
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		08FB77A9FE84155DC02AAC07 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08FB7799FE84155DC02AAC07 /* main.swift */; };
 		08FB77A4FE84155DC02AAC07 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08FB7794FE84155DC02AAC07 /* AppDelegate.swift */; };
 		08FB77A5FE84155DC02AAC07 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08FB7795FE84155DC02AAC07 /* ContentView.swift */; };
 		08FB77A6FE84155DC02AAC07 /* WeatherManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08FB7796FE84155DC02AAC07 /* WeatherManager.swift */; };
